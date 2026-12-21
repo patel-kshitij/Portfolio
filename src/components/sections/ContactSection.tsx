@@ -1,6 +1,6 @@
-import { GitHubIcon, LinkedInIcon } from '@/components/icons'
-import { site } from '@/lib/site'
-import styles from '@/styles/Sections.module.scss'
+import { GitHubIcon, LinkedInIcon } from "@/components/icons";
+import { site } from "@/lib/site";
+import styles from "@/styles/Sections.module.scss";
 
 /** Contact: what Kshitij is open to, how to reach him, his resume, and his profiles. */
 export default function ContactSection() {
@@ -8,16 +8,21 @@ export default function ContactSection() {
     <div className={styles.contact}>
       <p>{site.availability}</p>
       <p>
-        The fastest way to reach me is by{' '}
+        The fastest way to reach me is by{" "}
         <a href={`mailto:${site.email}`} className={styles.textLink}>
           email
         </a>
       </p>
       <p>
-        Here is the{' '}
-        <a href={site.repo} target="_blank" rel="noopener noreferrer" className={styles.textLink}>
+        Here is the{" "}
+        <a
+          href={site.repo}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={styles.textLink}
+        >
           source code
-        </a>
+        </a>{" "}
         for the portfolio.
       </p>
       <ul className={styles.socials}>
@@ -47,5 +52,5 @@ export default function ContactSection() {
         </li>
       </ul>
     </div>
-  )
+  );
 }
