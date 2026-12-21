@@ -92,7 +92,7 @@ test.describe('without JavaScript', () => {
 
   const pages = [
     { path: '/', title: 'Kshitij Patel', text: GREETING },
-    { path: '/about', title: 'About | Kshitij Patel', text: /Problem-solving/ },
+    { path: '/about', title: 'About | Kshitij Patel', text: /Problem solving/ },
     { path: '/projects', title: 'Projects | Kshitij Patel', text: projects[0].summary },
     { path: '/contact', title: 'Contact | Kshitij Patel', text: /The fastest way to reach me/ },
   ]
@@ -336,7 +336,7 @@ test.describe('case studies', () => {
 })
 
 test('links that leave the site open in a new tab safely', async ({ page }) => {
-  for (const path of ['/projects', '/contact']) {
+  for (const path of ['/about', '/projects', '/contact']) {
     await page.goto(path)
     const external = page.locator('a[target="_blank"]')
     expect(await external.count()).toBeGreaterThan(0)

@@ -15,6 +15,8 @@ export const site = {
   github: 'https://github.com/patel-kshitij',
   linkedin: 'https://www.linkedin.com/in/kshitijkumar-patel-077358175/',
   repo: 'https://github.com/patel-kshitij/Portfolio',
+  /** Kshitij's startup, linked from About. */
+  qrakr: 'https://qrakr.com',
   /** The resume served from `public/`. Replace the file, not this path, when the resume changes. */
   resume: '/resume.pdf',
   /** What Kshitij is open to, the sentence on Contact (decisions 17 and 25). */

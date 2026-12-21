@@ -49,7 +49,7 @@ export const sections: readonly Section[] = [
     description:
       'About Kshitij Patel: a backend developer in Halifax working in Python, TypeScript and AWS, founder of Qrakr Inc., and what he does away from the keyboard.',
     sitemapPriority: 0.8,
-    lastModified: '2026-09-18',
+    lastModified: '2026-12-02',
   },
   {
     id: 'projects',

@@ -336,3 +336,14 @@ Append-only. Never edit or delete an entry; add a new one that names the entry i
 **Why:** The owner's case study has one sentence per step, and a request that goes out and comes back is a real part of how a system works. Changing the words to suit the drawing would hide that.
 
 **Costs accepted:** A few more lines in the drawing code. The small tile drawing is unchanged; it has no arrow heads, so a pair still shows as one line there.
+
+## 27. About is rewritten in the owner's own words, shorter and plainer (2026-12-02)
+
+**Replaces:** the About tone part of entry 17. The rest of entry 17 holds.
+
+**Context:** The owner said the site's writing sounded like too much and not like him, and rewrote About himself.
+
+**Decision:** About is four short paragraphs in his words. The work history paragraph is gone, since it lives on the resume. The degree is written as Master of Applied Computer Science, never MSc. No colons or semicolons, and no lines that praise himself. No words are highlighted. The qrakr.com link reads its address from `site.qrakr` in `src/lib/site.ts`.
+
+**Costs accepted:** About no longer names Halifax, AWS, Python or TypeScript. The site description and the About search description still do.
+
