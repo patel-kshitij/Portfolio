@@ -12,18 +12,13 @@ export default function ContactSection() {
         <a href={`mailto:${site.email}`} className={styles.textLink}>
           email
         </a>
-        . My{' '}
-        <a href={site.resume} target="_blank" rel="noopener noreferrer" className={styles.textLink}>
-          resume
-        </a>{' '}
-        is one page, as a PDF.
       </p>
       <p>
-        This site is open source; the code is{' '}
+        Here is the{' '}
         <a href={site.repo} target="_blank" rel="noopener noreferrer" className={styles.textLink}>
-          on GitHub
+          source code
         </a>
-        .
+        for the portfolio.
       </p>
       <ul className={styles.socials}>
         <li>
