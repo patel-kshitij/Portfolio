@@ -1,33 +1,49 @@
-
-import { site } from '@/lib/site'
-import styles from '@/styles/Sections.module.scss'
+import { site } from "@/lib/site";
+import styles from "@/styles/Sections.module.scss";
 
 /** About: a few short paragraphs in the owner's own words. The words are decision 27. */
 export default function AboutSection() {
   return (
     <div className={styles.prose}>
       <p>
-        I&apos;m a software engineer. I still spend more time with my code than with actual people, but hey,
-        code never talks back. I have a Master of Applied Computer Science from Dalhousie University.
+        I&apos;m a software developer in Halifax, Nova Scotia. I build the
+        backend of things: the APIs, the databases and the cloud plumbing behind
+        them, mostly on <span className={styles.highlight}>AWS</span>. I still
+        spend more time with my code than with actual people, but hey, code
+        never talks back.
       </p>
       <p>
-        Right now I freelance, building websites and backends for clients, and I run{' '}
-        <a href={site.qrakr} target="_blank" rel="noopener noreferrer" className={styles.textLink}>
-          qrakr.com
-        </a>
-        , a small startup I founded. On the side I&apos;m teaching myself machine learning, and like
-        everything else, I learn it by building something I actually use.
+        Over the last three years I&apos;ve worked on payment and reporting
+        systems that handle thousands of transactions a day.{" "}
+        <span className={styles.highlight}>Python and TypeScript</span> are my
+        comfort zone. Next.js, Django, Flask and FastAPI are the tools I reach
+        for. I hold an MSc in Applied Computer Science from Dalhousie
+        University.
       </p>
       <p>
-        Problem solving is my favourite part of the job. I like taking a messy production issue or a new
-        feature, breaking it into pieces, and putting it back together in a way that is simple and fast. There
-        is nothing like the rush of fixing a bug that has been haunting me for hours. It&apos;s like slaying a
-        dragon, but nerdier.
+        On the side I&apos;m teaching myself{" "}
+        <span className={styles.highlight}>machine learning</span> the way I
+        learn everything is by building something I actually use. The current
+        one is a work board that plans my day in short blocks and learns from
+        what I really got done.
       </p>
       <p>
-        When I&apos;m not coding, I&apos;m travelling to new places and trying different cultures. I&apos;m
-        also a massive foodie, so if there&apos;s good food around, you can bet I&apos;m first in line. Every
-        journey needs a good snack, a questionable playlist and great company.
+        <span className={styles.highlight}>Problem-solving</span> is where I
+        truly shine. I enjoy taking a messy production issue or a new feature,
+        breaking it into pieces, and putting it back together in a way that is
+        simple and fast. There is nothing like the rush of fixing a bug that has
+        been haunting me for hours. It&apos;s like slaying a dragon, but
+        nerdier.
+      </p>
+      <p>
+        When I&apos;m not coding, you&apos;ll find me exploring the world:{" "}
+        <span className={styles.highlight}>travelling</span> to new places,
+        experiencing different cultures, and finding inspiration beyond the
+        screen. I&apos;m also a massive{" "}
+        <span className={styles.highlight}>foodie</span>; if there&apos;s good
+        food around, you can bet I&apos;m first in line. I firmly believe that
+        every journey needs a good snack, a questionable playlist and great
+        company.
       </p>
     </div>
   );
