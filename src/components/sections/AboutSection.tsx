@@ -1,4 +1,3 @@
-import { site } from "@/lib/site";
 import styles from "@/styles/Sections.module.scss";
 
 /** About: a few short paragraphs in the owner's own words. The words are decision 27. */
