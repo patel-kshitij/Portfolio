@@ -1,3 +1,4 @@
+
 import { site } from '@/lib/site'
 import styles from '@/styles/Sections.module.scss'
 
@@ -29,5 +30,5 @@ export default function AboutSection() {
         journey needs a good snack, a questionable playlist and great company.
       </p>
     </div>
-  )
+  );
 }
