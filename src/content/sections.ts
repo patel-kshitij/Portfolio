@@ -49,7 +49,7 @@ export const sections: readonly Section[] = [
     description:
       'About Kshitij Patel: a backend developer in Halifax working in Python, TypeScript and AWS, founder of Qrakr Inc., and what he does away from the keyboard.',
     sitemapPriority: 0.8,
-    lastModified: '2026-09-18',
+    lastModified: '2026-12-02',
   },
   {
     id: 'projects',
@@ -60,7 +60,7 @@ export const sections: readonly Section[] = [
     description:
       'Projects by Kshitij Patel: qrakr, an AI work board for ADHD users, a serverless image pipeline on AWS, and more.',
     sitemapPriority: 0.8,
-    lastModified: '2026-09-21',
+    lastModified: '2026-10-26',
   },
   {
     id: 'contact',
